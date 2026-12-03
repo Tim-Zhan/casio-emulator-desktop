@@ -1,4 +1,4 @@
-# 电脑端卡西欧模拟器 · 双计算器同屏（fx-991CN X + fx-991CN CW）
+# 卡西欧模拟器电脑版（Windows）· 双计算器同屏（fx-991CN X + fx-991CN CW）
 
 Windows 上的卡西欧科学计算器模拟器，把 `fx-991CN X` 和 `fx-991CN CW` 放进同一个窗口，左右并排、同时可用。加载卡西欧官方固件，由模拟层逐周期执行，运算与显示同真机。
 
@@ -100,4 +100,4 @@ fx991cncw/            fx-991CN CW 的 rom.bin、model.lua、interface.png
 
 ---
 
-<sub>关键词：电脑端卡西欧模拟器，卡西欧模拟器下载，卡西欧计算器模拟器电脑版，fx-991CN X 模拟器，fx-991CN CW 模拟器，991CNX 模拟器，991CNCW 模拟器，CLASSWIZ 模拟器，双计算器同屏，两个计算器同屏显示，Windows 卡西欧模拟器，Casio calculator emulator Windows</sub>
+<sub>关键词：卡西欧计算器电脑版，卡西欧模拟器电脑版，电脑端卡西欧模拟器，卡西欧模拟器下载，卡西欧计算器模拟器电脑版，卡西欧原厂固件，fx-991CNX 模拟器，fx-991CNCW 模拟器，FX-991CN X 模拟器，FX-991CN CW 模拟器，991CNX 模拟器，991CNCW 模拟器，CLASSWIZ 模拟器，双计算器同屏，两个计算器同屏显示，Windows 卡西欧模拟器，Casio ClassWiz calculator emulator for Windows</sub>
