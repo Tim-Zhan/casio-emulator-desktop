@@ -1,0 +1,14 @@
+# 构建产物 / 中间文件
+*.o
+*.obj
+build/
+obj/
+*.log
+
+# 本地配置
+*.ini
+!config.ini
+
+# Windows
+Thumbs.db
+desktop.ini
