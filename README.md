@@ -98,7 +98,7 @@ fx991cncw/            fx-991CN CW 的 rom.bin、model.lua、interface.png
 
 ## 相关项目
 
-- 安卓端卡西欧模拟器（单机显示 + 机型切换）：见本账号下的 **casio-emulator-android** 仓库
+- **[casio-emulator-android](https://github.com/Tim-Zhan/casio-emulator-android)** —— 安卓端卡西欧模拟器：手机上一次显示一台，顶部标签一键在 fx-991CN X / fx-991CN CW 之间切换
 
 ## 许可
 
