@@ -116,7 +116,7 @@ fx991cncw/            fx-991CN CW 的 rom.bin、model.lua、interface.png
 
 ## 相关项目
 
-- **[fx991cnx-cncw-phone](https://github.com/Tim-Zhan/fx991cnx-cncw-phone)** —— 手机版，一次显示一台，顶部标签在 fx-991CN X / fx-991CN CW 之间切换
+- **[fx991cnx-cw-phone](https://github.com/Tim-Zhan/fx991cnx-cw-phone)** —— 手机版，一次显示一台，顶部标签在 fx-991CN X / fx-991CN CW 之间切换
 
 ## 许可
 
